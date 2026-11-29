@@ -1,38 +1,62 @@
-
 # DC-DC Buck Converter Based DC Motor Drive
 
-## Overview
-This project involves the modeling of a DC motor drive system using MATLAB/Simulink, incorporating a DC-DC Buck Converter.
+## 1. Overview
 
-## Model Components
-- DC Motor
+This project focuses on the modeling and simulation of a DC motor drive system powered by a DC-DC Buck Converter using MATLAB/Simulink.
+
+The main objective is to investigate the dynamic behavior of a DC motor under different mechanical load conditions.
+
+## 2. System Components
+
+- DC Voltage Source
+- MOSFET Switching Device
+- Freewheeling Diode
+- Inductor and Capacitor
+- PWM Pulse Generator
+- Permanent Magnet DC Motor
 - Torque Load
-- Buck Converter subsystem
-- Motor current and speed measurement
-- Simulation and monitoring blocks
+- Voltage, Current and Speed Measurement Blocks
 
-## Project Objectives
-- Modeling a DC motor drive system.
-- Investigating motor behavior under load torque.
-- Monitoring armature current and angular speed.
-- Understanding the interaction between power electronics and electric machines.
+## 3. Project Objectives
 
-## Software
+- Modeling a DC-DC Buck Converter based DC motor drive.
+- Investigating motor armature current and angular speed.
+- Analyzing motor performance under different load torque conditions.
+- Examining the dynamic response to sudden load changes.
+
+## 4. Simulation Results
+
+### 4.1 Initial Simulation
+
+![Initial Simulation](results/simulation_results.png)
+
+### 4.2 Constant Load Torque Analysis
+
+The motor response was investigated under different constant load torque conditions.
+
+| Load Torque | Simulation |
+|---|---|
+| 0 Nm | [View Result](results/torque0.png) |
+| 0.5 Nm | [View Result](results/torque0.5.png) |
+| 1 Nm | [View Result](results/torque1.png) |
+| 1.5 Nm | [View Result](results/torque1.5.png) |
+
+### 4.3 Dynamic Load Response
+
+A step change in mechanical load torque was applied to investigate the motor's transient response.
+
+![Dynamic Load Response](results/dynamic_load_response.png)
+
+## 5. Software
+
 - MATLAB
 - Simulink
 
-## Project Status
-Ongoing – Model development and simulation analysis.
+## 6. Project Status
 
-## Repository Contents
+Ongoing – Further simulation studies and performance analysis are planned.
+
+## 7. Repository Contents
+
 - `DC_Motor_Buck_Converter.slx` – MATLAB/Simulink model.
-- ## Simulation Results
-
-The simulation was performed to observe the DC motor's dynamic response.
-
-### Armature Current
-The armature current initially rises to a peak value and gradually decreases toward its steady-state value.
-
-### Motor Speed
-The motor speed increases over time and approaches a steady-state operating point.
-
+- `results/` – Simulation output figures and experimental results.
