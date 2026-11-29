@@ -1,4 +1,4 @@
-# DC-DC-Buck-Converter-DC-Motor-Drive
+
 # DC-DC Buck Converter Based DC Motor Drive
 
 ## Overview
