@@ -36,6 +36,3 @@ The armature current initially rises to a peak value and gradually decreases tow
 ### Motor Speed
 The motor speed increases over time and approaches a steady-state operating point.
 
-### Simulation Output
-
-![Simulation Results](simulation_results.png)
