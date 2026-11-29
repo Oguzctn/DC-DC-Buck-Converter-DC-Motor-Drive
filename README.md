@@ -26,3 +26,16 @@ Ongoing – Model development and simulation analysis.
 
 ## Repository Contents
 - `DC_Motor_Buck_Converter.slx` – MATLAB/Simulink model.
+- ## Simulation Results
+
+The simulation was performed to observe the DC motor's dynamic response.
+
+### Armature Current
+The armature current initially rises to a peak value and gradually decreases toward its steady-state value.
+
+### Motor Speed
+The motor speed increases over time and approaches a steady-state operating point.
+
+### Simulation Output
+
+![Simulation Results](simulation_results.png)
